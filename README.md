@@ -17,3 +17,12 @@
 ## 出处
 思路受界面精修类 Skill 启发，全部文字与代码为 Yousj 原创重写，不复制任何上游原文。
 MIT License.
+
+
+## 新增模块（抖音8技能选装 2/3/4/6/8）
+- modules/08-social-media-research.md 社媒调研（2号）
+- modules/09-concat-video-editing.md 全自动剪辑 Concat（3号）
+- modules/10-scrapling.md 抓数据 Scrapling（4号）
+- modules/11-museai-skills-archive.md Muse 内置技能存档（6号）
+- modules/12-last30days.md 近30天全网调研（8号）
+每个模块含 Rust/Python/C++ 三语言重写代码示例。

@@ -157,3 +157,12 @@ description: Yousj Muse Skill — liquid glass UI, interface polish, and anti-AI
 实际代码：`src/liquid-glass.css`、`src/liquid-glass.js`（高光/倾斜/飞入容器）、
 `src/LiquidGlass.jsx`（React 版）、`examples/index.html`（可直接打开的演示页）、
 `references/recipes.md`（9 个交互配方）、`references/idea-bank.md`（9 品类案例）。
+
+
+## 新增模块（抖音8技能选装 2/3/4/6/8）
+- modules/08-social-media-research.md 社媒调研（2号）
+- modules/09-concat-video-editing.md 全自动剪辑 Concat（3号）
+- modules/10-scrapling.md 抓数据 Scrapling（4号）
+- modules/11-museai-skills-archive.md Muse 内置技能存档（6号）
+- modules/12-last30days.md 近30天全网调研（8号）
+每个模块含 Rust/Python/C++ 三语言重写代码示例。
