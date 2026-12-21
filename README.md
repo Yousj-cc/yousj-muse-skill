@@ -1,4 +1,4 @@
-# Yousj Claude Skill
+# Yousj Muse Skill
 
 综合 Skill 包，全部内容由 Yousj 重写增强，带实际代码，开箱可用。
 
@@ -11,7 +11,7 @@
 - `references/` — 9 个交互配方 + 9 品类创意案例库
 
 ## 用法
-把本仓库放进 Claude 的 skills 目录，或让 AI 先读 `SKILL.md` 再按任务读对应模块。
+把本仓库放进 Muse 的 skills 目录，或让 AI 先读 `SKILL.md` 再按任务读对应模块。
 演示：打开 `examples/index.html`，鼠标移卡片看折射高光，点按钮看飞入购物袋。
 
 ## 出处
