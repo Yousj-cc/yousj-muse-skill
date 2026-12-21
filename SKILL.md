@@ -1,9 +1,9 @@
 ---
-name: yousj-claude-skill
-description: Yousj Claude Skill — liquid glass UI, interface polish, and anti-AI-slop design. Use when building or refining web/App/mini-program interfaces: real refraction liquid glass (not flat translucent blur), finding delightful interactions hidden in ordinary actions, and removing generic AI-generated look. All content originally written by Yousj.
+name: yousj-muse-skill
+description: Yousj Muse Skill — liquid glass UI, interface polish, and anti-AI-slop design. Use when building or refining web/App/mini-program interfaces: real refraction liquid glass (not flat translucent blur), finding delightful interactions hidden in ordinary actions, and removing generic AI-generated look. All content originally written by Yousj.
 ---
 
-# Yousj Claude Skill
+# Yousj Muse Skill
 
 把界面做得不像 AI 套模板：真液态玻璃、藏在普通操作里的实物感交互、去 AI 味。
 全部内容由 Yousj 重写，代码可直接复制使用。
