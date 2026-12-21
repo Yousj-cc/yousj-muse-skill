@@ -1,4 +1,4 @@
-// Yousj Claude Skill — Liquid Glass React component (original by Yousj)
+// Yousj Muse Skill — Liquid Glass React component (original by Yousj)
 // Requires liquid-glass.css and the SVG filters from examples/index.html (render <GlassFilters/> once).
 import { useRef, useCallback } from "react";
 
