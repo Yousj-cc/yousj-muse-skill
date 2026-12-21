@@ -1,4 +1,4 @@
-// Yousj Claude Skill — Liquid Glass pointer highlight + tilt (original by Yousj)
+// Yousj Muse Skill — Liquid Glass pointer highlight + tilt (original by Yousj)
 // Usage: <script src="liquid-glass.js"></script> then YousjGlass.init()
 (function (global) {
   "use strict";
