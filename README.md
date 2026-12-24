@@ -16,7 +16,7 @@
 
 ## 出处
 思路受界面精修类 Skill 启发，全部文字与代码为 Yousj 原创重写，不复制任何上游原文。
-MIT License.
+MIT + NO CLAUDE License (MITNC-1.0).
 
 
 ## 新增模块（抖音8技能选装 2/3/4/6/8）
