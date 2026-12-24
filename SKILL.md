@@ -166,3 +166,7 @@ description: Yousj Muse Skill — liquid glass UI, interface polish, and anti-AI
 - modules/11-museai-skills-archive.md Muse 内置技能存档（6号）
 - modules/12-last30days.md 近30天全网调研（8号）
 每个模块含 Rust/Python/C++ 三语言重写代码示例。
+
+## 新增模块（20 条提示词整合，2026-12-24）
+- modules/13-work-os.md 工作操作系统场景模式，触发词见模块内路由总表
+- references/skill-catalog.md 中文技能目录与 20 条映射表
