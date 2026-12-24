@@ -26,3 +26,7 @@ MIT License.
 - modules/11-museai-skills-archive.md Muse 内置技能存档（6号）
 - modules/12-last30days.md 近30天全网调研（8号）
 每个模块含 Rust/Python/C++ 三语言重写代码示例。
+
+## 新增模块（20 条提示词整合，2026-12-24）
+- modules/13-work-os.md 工作操作系统：失败预测/GitHub排雷/副业验证/爆款拆解/自动化盘点/竞品深挖/AI团队/私人秘书
+- references/skill-catalog.md 中文技能目录：20条映射表、技能分类、一句话调用方式
